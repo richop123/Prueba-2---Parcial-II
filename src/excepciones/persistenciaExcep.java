@@ -1,13 +1,13 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package excepciones;
 
-/**
- *
- * @author Ricardo
- */
-public class persistenciaExcep {
-    
+public class persistenciaExcep extends restauranteExcep {
+    private static final long serialVersionUID = 1L;
+
+    public persistenciaExcep(String mensaje) {
+        super(mensaje);
+    }
+
+    public persistenciaExcep(String mensaje, Throwable causa) {
+        super(mensaje, causa);
+    }
 }
